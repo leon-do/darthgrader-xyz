@@ -177,3 +177,8 @@ select:focus-visible, button:focus-visible, input:focus-visible { outline: 2px s
 .about-body ul { margin: 0 0 10px; padding-left: 20px; display: grid; gap: 6px; }
 .about-body .cap { margin: 14px 0 4px; font-weight: 700; color: var(--text); }
 .about-body code { font-family: ui-monospace, Menlo, Consolas, monospace; color: var(--accent); }
+
+/* credit */
+.credit { margin: 16px 0 0; text-align: center; font-size: 0.82rem; }
+.credit a { color: var(--muted); text-decoration: none; }
+.credit a:hover, .credit a:focus-visible { color: var(--accent); text-decoration: underline; }

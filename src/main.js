@@ -147,6 +147,7 @@ $('#app').innerHTML = `
         </ul>
       </div>
     </details>
+    <p class="credit"><a href="https://github.com/leon-do/darthgrader-xyz/" target="_blank" rel="noopener">View source on GitHub</a></p>
   </footer>`;
 
 function gradeOptions(type, selected) {
